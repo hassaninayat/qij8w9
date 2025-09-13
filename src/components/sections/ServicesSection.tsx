@@ -1,4 +1,4 @@
-```tsx
+
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Container } from "@/components/layout/Container";
 import { Grid } from "@/components/layout/Grid";
@@ -70,4 +70,3 @@ export const ServicesSection = () => {
 };
 
 export default ServicesSection;
-```
