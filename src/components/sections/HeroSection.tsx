@@ -1,4 +1,4 @@
-```tsx
+
 import React from "react";
 import { Button } from "@/components/ui/button";
 
@@ -39,4 +39,3 @@ const HeroSection: React.FC<HeroSectionProps> = ({
 };
 
 export default HeroSection;
-```
